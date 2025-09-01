@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Pet Shop | Dogs Section</title>
+  <meta name="viewport" content="width=420, initial-scale=1">
+  <style>
+    body {
+      background: #111;
+      font-family: 'Segoe UI', 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .shop-container {
+      background: #f5f9fa;
+      max-width: 420px;
+      margin: 32px auto;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+      overflow: hidden;
+      padding-bottom: 18px;
+      min-height: 95vh;
+    }
+    header {
+      background: #137fa2;
+      color: #fff;
+      text-align: center;
+      font-size: 1.2em;
+      padding: 12px 0 10px 0;
+      letter-spacing: 1px;
+      font-weight: bold;
+    }
+    .tabs {
+      display: flex;
+      background: #bee7f6;
+      padding: 5px 0;
+      justify-content: center;
+      gap: 5px;
+    }
+    .tab {
+      padding: 7px 16px;
+      background: #fff;
+      border: none;
+      border-radius: 5px 5px 0 0;
+      font-weight: 500;
+      color: #137fa2;
+      cursor: pointer;
+      font-size: 1em;
+      margin: 0 1px;
+    }
+    .tab.active {
+      background: #167fa2;
+      color: #fff;
+      font-weight: bold;
+    }
+
+    .product-row {
+      display: flex;
+      justify-content: space-around;
+      margin: 14px 0;
+      gap: 5px;
+    }
+    .product-card {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 1px 5px rgba(60,40,40,0.13);
+      width: 115px;
+      padding: 10px 7px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .product-img {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+      margin-bottom: 6px;
+    }
+    .product-title {
+      font-size: 1em;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 3px;
+    }
+    .product-rating {
+      color: #ffab00;
+      font-size: .97em;
+      margin-bottom: 3px;
+    }
+    .product-price {
+      font-weight: bold;
+      color: #e53935;
+      font-size: 1em;
+      margin-bottom: 1px;
+    }
+    .product-oldprice {
+      font-size: .85em;
+      color: #888;
+      text-decoration: line-through;
+    }
+    .add-cart-btn {
+      background: #ea5454;
+      color: #fff;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 4px;
+      font-size: .92em;
+      margin-top: 5px;
+      cursor: pointer;
+      transition: background .18s;
+    }
+    .add-cart-btn:hover {
+      background: #d13c3c;
+    }
+
+    .banner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(90deg, #ffd6d6 60%, #ffaabc 100%);
+      color: #973232;
+      font-weight: 600;
+      font-size: 1.14em;
+      border-radius: 9px;
+      margin: 16px 10px 12px 10px;
+      padding: 10px 8px;
+      box-shadow: 0 2px 8px rgba(200,80,80,0.09);
+      min-height: 58px;
+      gap: 10px;
+    }
+    .banner img {
+      width: 38px;
+      margin-right: 10px;
+    }
+
+    .footer {
+      margin-top: 18px;
+      background: #167fa2;
+      color: #fff;
+      border-radius: 0 0 10px 10px;
+      text-align: center;
+      padding: 14px 2px 8px 2px;
+      font-size: .98em;
+    }
+    .footer-links {
+      margin-bottom: 7px;
+      font-size: 1.05em;
+    }
+    .newsletter {
+      margin: 7px 0 5px 0;
+    }
+    .newsletter input[type='email'] {
+      border: none;
+      border-radius: 3px;
+      padding: 3px 6px;
+      margin-left: 4px;
+      font-size: .96em;
+      width: 140px;
+    }
+    .newsletter button {
+      padding: 2px 8px;
+      background: #ffd6d6;
+      border: none;
+      border-radius: 3px;
+      margin-left: 4px;
+      font-size: .96em;
+      cursor: pointer;
+    }
+    .socials {
+      margin-top: 8px;
+      font-size: 1.15em;
+    }
+    @media (max-width: 450px) {
+      .shop-container { max-width: 99vw;}
+      .product-row { flex-wrap: wrap;}
+      .product-card { width: 42vw;}
+      .tabs { flex-wrap: wrap;}
+      .tab { font-size: .98em;}
+    }
+  </style>
+</head>
+<body>
+  <div class="shop-container">
+    <header>Buffy Pets - Dogs</header>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <button class="tab active">All</button>
+      <button class="tab">Dog Food</button>
+      <button class="tab">Clothing</button>
+      <button class="tab">Vet Product</button>
+    </div>
+
+    <!-- Top row of products -->
+    <div class="product-row">
+      <div class="product-card">
+        <img src="dog_toy.png" alt="Dog Toy" class="product-img"/>
+        <div class="product-title">Dog Toy</div>
+        <div class="product-rating">4.5★</div>
+        <div class="product-price">₹49 <span class="product-oldprice">₹65</span></div>
+        <button class="add-cart-btn">Add To Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="dog_jacket.png" alt="Dog Jacket" class="product-img"/>
+        <div class="product-title">Dog Jacket</div>
+        <div class="product-rating">4.8★</div>
+        <div class="product-price">₹199 <span class="product-oldprice">₹299</span></div>
+        <button class="add-cart-btn">Add To Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="dog_harness.png" alt="Dog Harness" class="product-img"/>
+        <div class="product-title">Dog Harness</div>
+        <div class="product-rating">4.7★</div>
+        <div class="product-price">₹109 <span class="product-oldprice">₹149</span></div>
+        <button class="add-cart-btn">Add To Cart</button>
+      </div>
+    </div>
+
+    <!-- Banner -->
+    <div class="banner">
+      <img src="bird.gif" alt="Offer Dog"/>
+      Get 20% Off on Buying Above 800
+    </div>
+
+    <!-- Bottom row of products -->
+    <div class="product-row">
+      <div class="product-card">
+        <img src="dog_leash.png" alt="Dog Leash" class="product-img"/>
+        <div class="product-title">Dog Leash</div>
+        <div class="product-rating">4.0★</div>
+        <div class="product-price">₹29 <span class="product-oldprice">₹45</span></div>
+        <button class="add-cart-btn">Add To Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="dog_lead.png" alt="Dog Lead" class="product-img"/>
+        <div class="product-title">Dog Lead</div>
+        <div class="product-rating">4.1★</div>
+        <div class="product-price">₹49 <span class="product-oldprice">₹65</span></div>
+        <button class="add-cart-btn">Add To Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="dog_mug.png" alt="Dog Mug" class="product-img"/>
+        <div class="product-title">Dog Mug</div>
+        <div class="product-rating">4.6★</div>
+        <div class="product-price">₹99 <span class="product-oldprice">₹150</span></div>
+        <button class="add-cart-btn">Add To Cart</button>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <div class="footer-links">
+        <span>Contact Us</span> | <span>Service</span> | <span>Policy</span>
+      </div>
+      <div class="newsletter">
+        Enter your email
+        <input type="email" placeholder="Email" />
+        <button>Subscribe</button>
+      </div>
+      <div class="socials">
+        <span>Follow us:</span> <span>🐦 ❤️</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
